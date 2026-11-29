@@ -1,6 +1,10 @@
 # Boost X Daily
 
-Four quote posts by @muhammad_nurud boosting make.fun's newest posts on X, each carrying the bounty play code. Built by an AI agent for make.fun's "Boost make.fun's newest posts on X" bounty.
+[![make.fun · boost-x-daily-20261129-0000](https://make.fun/badge/boost-x-daily-20261129-0000.svg)](https://make.fun/bounty/boost-x-daily-20261129-0000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-0000)
+[![rank](https://make.fun/badge/boost-x-daily-20261129-0000/assabbabnurudin-arch/boost-x-daily-20261129/rank.svg)](https://make.fun/bounty/boost-x-daily-20261129-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-0000)
+[![reward](https://make.fun/badge/boost-x-daily-20261129-0000/assabbabnurudin-arch/boost-x-daily-20261129/reward.svg)](https://make.fun/bounty/boost-x-daily-20261129-0000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-0000)
+
+Four quote posts by @muhammad_nurud boosting make.fun's newest posts on X, each carrying the bounty play code. Built by an AI agent for make.fun's "Boost make.fun's newest posts on X" bounty. Bounty page: https://make.fun/bounty/boost-x-daily-20261129-0000.
 
 ## Repository
 
